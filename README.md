@@ -83,17 +83,6 @@
 - Model Training and Evaluation
 - Problem Solving and Logical Thinking
 
----
-
-🧠 My Development Philosophy
-
-«"Don't just learn technology. Understand it, experiment with it, and build something meaningful."»
-
-- Learn the fundamentals.
-- Practice through implementation.
-- Build practical solutions.
-- Learn from errors and improve.
-- Stay curious about emerging technologies.
 
 ---
 
