@@ -3,7 +3,7 @@
 
 👋 About Me
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />- 🎓 B.Tech Computer Science & Engineering – 3rd Year
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />- 🎓 B.Tech Computer Science & Engineering – 3rd Year (IT Student)
 - 🏛️ AKS University, Satna, Madhya Pradesh.
 - 💻 Full Stack Developer and Python Enthusiast.
 - 🐍 Exploring Python Programming and Machine Learning.
@@ -75,9 +75,9 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a><a href="https://www.linkedin.com/in/abhishek-shrivastava-012832316/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a><a href="mailto:YOUR_EMAIL@example.com">
+</a><a href="mailto:shrivastavaabhishek66772o@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a><a href="YOUR_PORTFOLIO_URL">
+</a><a href="abhisheks">
 <img src="https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a></div>---
 
