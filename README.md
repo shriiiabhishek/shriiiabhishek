@@ -77,7 +77,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a><a href="mailto:shrivastavaabhishek66772o@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a><a href="www.abhishekshriipf0.netlify.app">
+</a><a href="https://abhishekshriipf0.netlify.app/">
 <img src="https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a></div>---
 
